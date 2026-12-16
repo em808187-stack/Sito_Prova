@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit AI gratuito di 60 minuti — Tremendis</title>
+<meta name="description" content="Prenota l'audit AI gratuito di 60 minuti: guardiamo come lavorate e ti diciamo, processo per processo, dove l'AI ti fa guadagnare. Alla fine hai la tua Mappa AI.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ---------- Token dal brand Tremendis (brand/brand-guidelines.json) ---------- */
+:root{
+  --navy:#101B2B;--ice:#DFE9F8;--ink:#010100;--deep:#0A121E;
+  --slate:#3A4D66;--steel:#6D84A3;--mist:#94A9C6;--fog:#E5EAF2;--paper:#F2F5F9;--white:#fff;
+  --serif:"Instrument Serif","Times New Roman",Times,serif;
+  --sans:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --wrap:1180px;--pad:clamp(20px,5vw,56px);--vpad:clamp(64px,9vw,128px);
+  --gap:clamp(20px,3vw,36px);--r:14px;--hdr:72px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--sans);background:var(--navy);color:var(--navy);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+section{scroll-margin-top:var(--hdr)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:var(--vpad) var(--pad)}
+
+/* Superfici */
+.dark{background:var(--navy);color:var(--ice)}
+.light{background:var(--paper);color:var(--navy)}
+.fog{background:var(--fog);color:var(--navy)}
+.dark p{color:var(--mist)}
+.light p,.fog p{color:var(--slate)}
+.grid-bg{position:relative;isolation:isolate}
+.grid-bg::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(90deg,rgba(223,233,248,.043) 1px,transparent 1px),linear-gradient(rgba(223,233,248,.043) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%)}
+
+/* Tipografia */
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:.98}
+.t-xl{font-size:clamp(40px,6.4vw,84px)}
+.t-lg{font-size:clamp(34px,4.8vw,64px)}
+.t-md{font-size:clamp(24px,2.4vw,32px);line-height:1.05}
+p{font-size:clamp(15px,1.3vw,17px);line-height:1.6}
+.lead{font-size:clamp(17px,1.6vw,21px);line-height:1.55}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+
+/* Bottoni (pill, dal brand) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 28px;border-radius:9999px;
+  font:500 16px/1.2 var(--sans);cursor:pointer;border:1px solid transparent;text-align:center;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn:active{transform:translateY(1px)}
+.btn-ice{background:var(--ice);color:var(--navy)}
+.btn-ice:hover{background:var(--white)}
+.btn-navy{background:var(--navy);color:var(--ice)}
+.btn-navy:hover{background:var(--slate)}
+.btn-ghost{background:transparent;color:var(--ice);border-color:var(--slate)}
+.btn-ghost:hover{border-color:var(--mist)}
+.light .btn-ghost,.fog .btn-ghost{color:var(--navy);border-color:var(--mist)}
+.light .btn-ghost:hover,.fog .btn-ghost:hover{border-color:var(--navy)}
+.btn.full{display:flex;width:100%}
+:focus-visible{outline:2px solid var(--steel);outline-offset:3px}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:50;height:var(--hdr);background:rgba(16,27,43,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(58,77,102,.5)}
+.hdr .in{max-width:var(--wrap);height:100%;margin:0 auto;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hdr .logo svg{height:26px;width:auto;color:var(--ice)}
+.hdr .btn{min-height:40px;padding:0 20px;font-size:15px}
+
+/* 1 · Hero tipografico (016) */
+.h16{text-align:center;position:relative;overflow:hidden}
+.h16::after{content:"";position:absolute;width:900px;height:900px;left:50%;top:-30%;transform:translateX(-50%);z-index:-1;
+  background:radial-gradient(circle,rgba(58,77,102,.55),transparent 62%);pointer-events:none}
+.h16 .wrap{padding-top:clamp(72px,11vw,150px);padding-bottom:clamp(72px,10vw,130px)}
+.h16-title{font-size:clamp(44px,8.2vw,112px);line-height:.98;letter-spacing:-.02em;max-width:min(100%,900px);margin:0 auto;color:var(--ice)}
+.h16-title .ln{display:block}
+.h16-mark{display:inline-block;background:var(--ice);color:var(--navy);border-radius:.14em;padding:.02em .2em .06em;font-style:italic}
+.h16-sub{max-width:min(100%,46ch);margin:clamp(24px,3vw,34px) auto 0}
+.h16-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:clamp(30px,4vw,42px)}
+@media (min-width:380px){.h16-cta{flex-wrap:nowrap}}
+.h16-note{margin-top:22px;font-size:14px!important;color:var(--steel)!important}
+
+/* 2 · Lista dei dolori (026) */
+.col26{max-width:720px}
+.pains{list-style:none;margin-top:clamp(30px,4vw,46px);border-top:1px solid #D3DCE8}
+.pains li{display:flex;gap:clamp(14px,2.4vw,22px);align-items:flex-start;padding:clamp(16px,2.3vw,22px) 0;border-bottom:1px solid #D3DCE8}
+.xr{flex:none;width:32px;height:32px;border-radius:999px;border:1px solid var(--navy);display:grid;place-items:center;font-size:17px;line-height:1;margin-top:0;color:var(--navy)}
+.say{font-size:clamp(16px,1.8vw,20px);line-height:1.45;color:var(--navy)}
+.chiusura26{margin-top:clamp(26px,3vw,36px);max-width:52ch;font-family:var(--serif);font-size:clamp(24px,2.6vw,32px)!important;line-height:1.15!important;color:var(--navy)!important}
+
+/* 3 · Rottura non è X, è Y (033) */
+.hinge{background:var(--ink);color:var(--ice);position:relative;overflow:hidden}
+.hinge::after{content:"";position:absolute;right:-200px;top:50%;width:700px;height:700px;transform:translateY(-50%);
+  background:radial-gradient(circle,rgba(58,77,102,.45),transparent 62%);pointer-events:none}
+.hinge .wrap{position:relative;z-index:1;padding-top:clamp(72px,12vw,150px);padding-bottom:clamp(72px,12vw,150px)}
+.riga{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.02;font-size:clamp(40px,7.4vw,96px);max-width:20ch}
+.riga .att{font-family:var(--sans);font-size:.3em;letter-spacing:.1em;text-transform:uppercase;vertical-align:.55em;margin-right:.6em;font-weight:500}
+.riga.giu{color:var(--slate)}
+.riga.giu .cat{text-decoration:line-through;text-decoration-thickness:.05em;text-decoration-color:var(--steel)}
+.riga.giu .att{color:var(--slate)}
+.riga.su{color:var(--ice);margin-top:clamp(12px,2vw,24px)}
+.riga.su .att{color:var(--steel)}
+.riga.su em{font-style:italic}
+
+/* 4 · Prenotazione call (108) */
+.top108{max-width:66ch}
+.duo{display:grid;gap:clamp(20px,3vw,28px);margin-top:clamp(32px,4vw,48px);align-items:stretch}
+@media (min-width:880px){.duo{grid-template-columns:1.15fr .85fr}}
+.card{background:var(--white);border:1px solid #D3DCE8;border-radius:var(--r);padding:clamp(20px,2.6vw,32px)}
+.pane{display:flex;flex-direction:column}
+.panehd{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.panehd h3{font-size:clamp(24px,2.2vw,30px)}
+.tz{font-size:13px!important;margin-top:6px;color:var(--steel)!important}
+.monthnav{display:flex;align-items:center;gap:6px}
+.monthnav b{font-weight:500;font-size:14px;min-width:120px;text-align:center;text-transform:capitalize}
+.mnbtn{width:34px;height:34px;border-radius:999px;border:1px solid #D3DCE8;background:var(--white);color:var(--navy);cursor:pointer;display:grid;place-items:center;font-size:16px}
+.mnbtn:hover:not(:disabled){border-color:var(--navy)}
+.mnbtn:disabled{opacity:.35;cursor:default}
+.cal{margin-top:18px}
+.dows,.days{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(4px,1vw,7px)}
+.dows{margin-bottom:8px}
+.dows span{text-align:center;font-size:11.5px;font-weight:600;color:var(--steel);letter-spacing:.06em}
+.day{min-width:0;aspect-ratio:1;display:grid;place-items:center;border-radius:10px;border:1px solid #D3DCE8;background:var(--white);color:var(--navy);font:500 15px/1 var(--sans);cursor:pointer;transition:background .15s,border-color .15s}
+.day.off{border:1px dashed #D3DCE8;background:transparent;color:#A9B7CA;font-weight:400;cursor:default}
+.day.blank{border:0;background:transparent;cursor:default}
+.day.on:hover{border-color:var(--navy)}
+.day.sel{background:var(--navy);border-color:var(--navy);color:var(--ice)}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:12.5px;color:var(--steel)}
+.key span{display:flex;gap:7px;align-items:center}
+.sw{flex:none;width:15px;height:15px;border-radius:5px;border:1px solid #D3DCE8;background:var(--white)}
+.sw.no{border-style:dashed;background:transparent}
+.pick{font-size:14px!important;margin-top:6px}
+.pick b{color:var(--navy);font-weight:600}
+.slots{display:flex;flex-direction:column;gap:9px;margin-top:18px;min-height:clamp(140px,24vw,300px)}
+.slot{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;border:1px solid #D3DCE8;border-radius:10px;background:var(--white);color:var(--navy);padding:13px 16px;font:500 15px/1.2 var(--sans);cursor:pointer}
+.slot em{font-style:normal;font-weight:400;font-size:13px;color:var(--steel)}
+.slot:hover{border-color:var(--navy)}
+.slot.sel{background:var(--navy);border-color:var(--navy);color:var(--ice)}
+.slot.sel em{color:var(--mist)}
+.vuoto{border:1px dashed var(--mist);border-radius:10px;padding:22px 16px;text-align:center;font-size:14px!important;color:var(--steel)!important}
+.panefoot{margin-top:auto;padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.panefoot small{font-size:13px;color:var(--steel);line-height:1.45;text-align:center}
+#conferma[aria-disabled="true"]{opacity:.35;pointer-events:none}
+.done{display:none;border-radius:10px;background:var(--navy);color:var(--ice);padding:18px;text-align:center}
+.done strong{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.1;margin-bottom:6px}
+.done span{font-size:14px;color:var(--mist)}
+.booked .done{display:block}
+.booked #conferma{display:none}
+.who{margin-top:clamp(24px,3vw,34px);display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.avatar{flex:none;width:clamp(84px,18vw,104px);aspect-ratio:1;border-radius:999px;background:radial-gradient(circle at 30% 25%,var(--slate),var(--navy));color:var(--ice);display:grid;place-items:center;font-family:var(--serif);font-size:38px}
+.who .txt{flex:1 1 240px;min-width:0;max-width:60ch}
+.who strong{display:block;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.1}
+.who .role{font-size:13px!important;color:var(--steel)!important;margin:2px 0 6px}
+
+/* 5 · Vecchio modo / nuovo modo (036) */
+.testa{max-width:60ch}
+.confronto{display:grid;gap:var(--gap);margin-top:clamp(34px,4.5vw,54px)}
+.col{display:flex;flex-direction:column;gap:16px;min-width:0;border-radius:var(--r);padding:clamp(22px,2.8vw,34px)}
+.col .et{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.col h3{font-size:clamp(26px,2.6vw,34px);line-height:1.05}
+.voce{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.45}
+.mk{flex:none;width:18px;height:18px;margin-top:2px;border-radius:999px;display:grid;place-items:center;font-size:11px;line-height:1}
+.vecchio{background:transparent;border:1px solid var(--slate)}
+.vecchio .et{color:var(--slate)}
+.vecchio h3{color:var(--steel)}
+.vecchio .voce{color:var(--mist)}
+.vecchio .mk{border:1px dashed var(--slate);color:var(--slate)}
+.nuovo{background:var(--ice);color:var(--navy);box-shadow:0 30px 60px -20px rgba(1,1,0,.6)}
+.nuovo .et{color:var(--slate)}
+.nuovo .mk{background:var(--navy);color:var(--ice)}
+@media (min-width:820px){
+  .confronto{grid-template-columns:1fr 1fr;column-gap:var(--gap);row-gap:16px;align-items:start}
+  @supports (grid-template-rows:subgrid){
+    .confronto{grid-template-rows:auto auto repeat(5,auto)}
+    .col{display:grid;grid-row:1 / span 7;grid-template-rows:subgrid;gap:16px}
+  }
+}
+
+/* 6 · Tre step (039) */
+.intro39{max-width:680px;margin:0 auto;text-align:center}
+.steps{position:relative;display:grid;gap:clamp(34px,4vw,44px);margin-top:clamp(40px,5vw,64px)}
+.steps::before{content:"";display:none;position:absolute;top:36px;left:16.6%;right:16.6%;height:1px;background:var(--mist)}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr);gap:clamp(24px,3.5vw,48px)}.steps::before{display:block}}
+.step{position:relative;z-index:1;text-align:center;display:flex;flex-direction:column;align-items:center}
+.num{width:72px;height:72px;border-radius:999px;border:1px solid var(--navy);background:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-size:34px;color:var(--navy);line-height:1}
+.step:last-child .num{background:var(--navy);color:var(--ice)}
+.step h3{margin-top:20px}
+.step p{margin-top:10px;max-width:34ch}
+.esito{margin-top:16px;border-top:1px solid #C9D4E3;padding-top:14px;font-size:14.5px;font-weight:500;color:var(--navy);width:100%;max-width:34ch}
+.chiusura39{margin-top:clamp(40px,5vw,60px);text-align:center}
+.chiusura39 p{margin-top:14px;font-size:14px!important;color:var(--steel)!important}
+
+/* 7 · Obiezione (088) */
+.intro88{max-width:700px}
+.blocks{display:flex;flex-direction:column;gap:clamp(18px,2.6vw,30px);margin-top:clamp(32px,4vw,50px)}
+.blk{padding:clamp(26px,4vw,52px)}
+.count{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
+.blk h3{font-size:clamp(28px,3.4vw,44px);line-height:1.05;margin-top:12px;max-width:26ch;color:var(--navy)}
+.body88{max-width:64ch;margin-top:20px;display:flex;flex-direction:column;gap:14px}
+.punch{margin-top:22px;border-left:2px solid var(--navy);padding-left:18px;max-width:58ch;color:var(--navy)!important;font-weight:500;font-size:clamp(16px,1.7vw,19px)!important;line-height:1.45}
+.proof{margin-top:22px;padding-top:18px;border-top:1px solid #D3DCE8;display:flex;gap:16px;align-items:center;font-size:14.5px!important;line-height:1.5}
+.proof .yr{flex:none;font-family:var(--serif);font-size:30px;line-height:1;color:var(--navy);padding-right:16px;border-right:1px solid #D3DCE8}
+.close88{margin-top:clamp(28px,3.5vw,42px);display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center}
+.close88 p{margin:0;font-size:15px!important}
+
+/* 8 · Banda CTA (099) */
+.band{background:linear-gradient(105deg,var(--ink) 18%,rgba(1,1,0,.82) 52%,var(--navy) 100%);color:var(--ice);position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;left:50%;bottom:-420px;width:900px;height:900px;transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(58,77,102,.5),transparent 62%);pointer-events:none}
+.band .wrap{position:relative;z-index:1;padding-block:clamp(72px,11vw,140px)}
+.mid{max-width:760px;margin:0 auto;text-align:center}
+.mid .row2{display:block}
+.mid .lead{margin-top:clamp(20px,2.6vw,28px)}
+.acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:clamp(30px,4.4vw,46px)}
+.acts .btn{flex:1 1 min(100%,230px);max-width:320px}
+.foot99{display:block;margin-top:20px;font-size:13px;color:var(--steel)}
+
+/* 9 · FAQ (084) */
+.head84{max-width:640px}
+.qas{display:grid;gap:clamp(32px,4vw,46px);margin-top:clamp(34px,4.5vw,56px)}
+@media (min-width:780px){.qas{grid-template-columns:1fr 1fr;column-gap:clamp(40px,6vw,96px)}}
+.qa84 .q{font-family:var(--sans);font-size:clamp(17px,1.7vw,19px);font-weight:600;letter-spacing:-.01em;line-height:1.35;color:var(--navy)}
+.qa84 .a{margin-top:8px;max-width:46ch}
+.end84{margin-top:clamp(40px,5vw,60px);border-top:1px solid #D3DCE8;padding-top:clamp(22px,3vw,30px);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.end84 p{margin:0;font-family:var(--serif);font-size:clamp(26px,2.6vw,34px)!important;line-height:1.1;color:var(--navy)!important}
+.end84 .cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Footer */
+.ftr{background:var(--deep);color:var(--steel);border-top:1px solid rgba(58,77,102,.5)}
+.ftr .in{max-width:var(--wrap);margin:0 auto;padding:36px var(--pad);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;font-size:13px}
+.ftr svg{height:22px;width:auto;color:var(--ice)}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Tremendis — torna su"><svg viewBox="0 0 3345.000000 733.000000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,733.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"><path d="M4341 7224 c-81 -41 -100 -67 -465 -639 -91 -143 -209 -325 -260
+-405 -52 -80 -150 -231 -218 -337 -68 -106 -139 -217 -158 -247 -19 -30 -97
+-153 -174 -273 -152 -240 -308 -483 -447 -698 -50 -77 -124 -194 -166 -260
+-41 -66 -94 -149 -118 -185 -23 -36 -69 -105 -100 -155 -59 -92 -87 -135 -217
+-335 -41 -63 -87 -136 -104 -162 -16 -26 -97 -152 -180 -280 -83 -128 -179
+-276 -213 -328 -33 -52 -122 -189 -197 -305 -75 -115 -182 -282 -237 -370 -55
+-88 -138 -218 -185 -290 -204 -314 -241 -371 -368 -570 -73 -115 -140 -219
+-148 -231 -55 -79 -285 -455 -294 -483 -30 -86 2 -177 77 -219 50 -28 105 -43
+330 -88 288 -57 399 -76 721 -126 116 -18 564 -18 645 0 646 142 841 528 694
+1372 -153 872 -153 1298 -3 1845 60 219 129 391 222 554 20 36 44 79 52 96 8
+16 42 57 75 90 108 109 203 106 470 -16 33 -15 105 -46 160 -69 55 -23 125
+-53 155 -67 30 -14 75 -33 100 -43 25 -10 80 -34 123 -54 43 -20 81 -36 83
+-36 3 0 31 -12 62 -26 31 -14 71 -32 87 -39 17 -7 68 -29 115 -50 47 -20 99
+-43 115 -50 17 -7 80 -34 140 -60 61 -26 124 -53 140 -60 17 -7 59 -27 95 -43
+36 -17 133 -59 215 -95 437 -188 820 -374 876 -424 107 -97 112 -189 22 -428
+-203 -538 -684 -1201 -1477 -2039 -376 -396 -371 -391 -386 -431 -28 -74 30
+-96 145 -56 58 21 638 276 983 432 35 16 65 29 67 29 2 0 32 13 67 29 35 16
+108 48 163 71 55 23 134 58 175 77 41 19 167 75 280 123 203 87 275 119 378
+166 29 13 55 24 58 24 6 0 115 46 191 81 24 10 45 19 48 19 5 0 171 69 232 96
+17 8 34 14 37 14 4 0 44 16 89 36 102 45 97 43 247 103 1005 399 948 375 1029
+430 127 87 191 191 191 311 0 167 -113 290 -419 455 -228 123 -316 168 -1121
+571 -766 385 -893 449 -1125 573 -508 273 -847 570 -964 846 -5 11 -18 41 -29
+65 -11 25 -26 63 -33 85 -6 22 -16 51 -20 65 -78 224 -90 401 -98 1415 -5 571
+-11 880 -18 900 -43 123 -106 152 -212 99z"></path><path d="M29485 5870 c-48 -19 -260 -50 -346 -50 -18 0 -19 -22 -19 -810 0
+-445 -3 -810 -8 -810 -4 0 -13 15 -21 33 -191 454 -434 637 -817 613 -432 -27
+-789 -364 -903 -851 -7 -27 -16 -66 -21 -85 -9 -39 -24 -134 -41 -260 -14
+-109 -14 -642 1 -751 30 -231 30 -234 66 -384 89 -380 322 -666 626 -769 227
+-76 513 -70 705 15 24 11 45 19 48 19 40 0 238 180 310 282 55 79 55 80 55
+-122 l0 -180 220 0 220 0 0 2060 0 2060 -27 -1 c-16 0 -37 -4 -48 -9z m-1026
+-1181 c221 -36 432 -203 527 -419 28 -62 34 -78 48 -123 98 -302 118 -1428 30
+-1762 -41 -159 -90 -246 -206 -371 -216 -230 -580 -243 -794 -27 -133 135
+-208 344 -256 718 -20 158 -17 936 5 1085 57 396 140 621 282 766 80 80 138
+112 245 133 25 5 47 9 49 10 2 1 34 -4 70 -10z"></path><path d="M10382 5713 l3 -108 478 -5 477 -5 3 -1915 2 -1915 278 -3 277 -2 0
+1920 0 1920 478 2 477 3 3 108 3 107 -1241 0 -1241 0 3 -107z"></path><path d="M30500 5753 c-177 -65 -257 -214 -198 -370 111 -298 541 -221 541 97
+1 179 -189 329 -343 273z"></path><path d="M20405 4844 c-140 -18 -251 -58 -399 -143 -146 -84 -363 -323 -403
+-443 -11 -35 -43 14 -43 67 0 77 -107 300 -179 373 -168 173 -521 197 -804 54
+-173 -87 -372 -283 -477 -470 -13 -23 -27 -42 -32 -42 -4 0 -8 135 -8 300 0
+165 -2 300 -5 300 -3 0 -47 -14 -97 -30 -81 -27 -189 -45 -313 -53 l-40 -2 0
+-1495 0 -1495 228 -3 227 -2 0 991 c0 965 2 1032 32 1179 30 152 141 403 198
+450 3 3 23 26 43 52 215 266 614 299 737 60 45 -86 44 -63 50 -1422 l5 -1305
+228 -3 227 -2 0 993 c0 1023 2 1082 41 1222 6 22 13 52 16 68 3 15 9 30 14 33
+5 3 9 12 9 21 0 94 223 394 345 463 80 46 101 56 135 67 253 80 427 12 488
+-192 30 -102 32 -183 32 -1417 l0 -1258 225 2 225 3 0 1236 c0 713 -4 1268
+-10 1311 -45 355 -338 579 -695 532z"></path><path d="M13358 4835 c-29 -29 -247 -75 -355 -75 l-63 0 0 -1500 0 -1500 230
+0 230 0 0 976 c0 631 4 992 10 1022 6 26 15 70 21 97 14 67 70 248 81 259 4 6
+8 16 8 24 0 62 180 358 247 405 133 95 299 72 362 -50 14 -27 15 -202 1 -252
+-5 -20 -23 -94 -40 -166 -17 -71 -35 -146 -40 -166 -20 -73 -31 -69 179 -69
+202 0 198 -1 212 54 4 17 17 67 29 111 103 394 46 698 -147 786 -106 48 -280
+54 -373 12 -19 -8 -51 -22 -70 -31 -102 -46 -219 -152 -298 -270 -61 -91 -162
+-312 -162 -354 0 -10 -4 -18 -10 -18 -6 0 -10 125 -10 355 0 338 -1 355 -18
+355 -10 0 -21 -2 -24 -5z"></path><path d="M15800 4825 c-316 -71 -598 -279 -752 -556 -14 -25 -31 -54 -37 -65
+-201 -351 -264 -1085 -139 -1614 91 -389 386 -719 738 -829 41 -13 86 -27 100
+-31 116 -37 441 -49 565 -21 87 19 184 49 232 72 24 10 45 19 48 19 20 0 148
+91 202 143 168 161 234 325 252 627 9 160 14 152 -99 185 -111 32 -135 33
+-125 3 14 -44 18 -356 5 -406 -128 -497 -682 -707 -1107 -420 -123 82 -248
+264 -288 418 -3 14 -10 41 -15 60 -11 40 -35 188 -45 270 -9 74 -33 553 -28
+563 2 4 380 7 839 7 l834 0 0 133 c0 273 -40 571 -102 762 -103 319 -340 582
+-590 656 -132 39 -369 51 -488 24z m259 -116 c135 -43 240 -137 309 -274 58
+-117 75 -168 119 -365 16 -76 53 -502 53 -628 l0 -42 -612 2 -613 3 3 110 c18
+699 170 1040 532 1193 34 14 165 15 209 1z"></path><path d="M22735 4828 c-334 -79 -606 -272 -757 -537 -122 -213 -176 -375 -227
+-686 -24 -145 -34 -425 -21 -595 12 -172 38 -353 60 -420 4 -14 13 -45 20 -70
+85 -309 309 -572 610 -716 84 -40 91 -43 155 -60 166 -44 190 -47 375 -48 261
+-1 388 30 598 145 134 73 297 282 334 428 30 119 39 181 45 308 l6 142 -24 9
+c-13 6 -44 16 -69 22 -25 7 -63 19 -85 26 -53 16 -58 9 -46 -67 63 -385 -85
+-701 -394 -844 -139 -64 -350 -78 -495 -33 -75 23 -146 52 -172 70 -14 10 -30
+18 -35 18 -62 0 -236 242 -290 405 -19 56 -27 89 -52 220 -21 108 -58 675 -46
+695 4 6 311 10 841 10 l834 0 0 116 c0 162 -27 466 -50 569 -100 443 -275 699
+-575 840 -120 56 -409 85 -540 53z m246 -122 c106 -32 237 -137 284 -227 45
+-86 55 -111 84 -194 52 -155 84 -358 95 -600 4 -71 9 -165 13 -207 l6 -78
+-618 0 -617 0 6 123 c19 368 57 601 122 755 36 83 51 112 95 178 138 206 348
+305 530 250z"></path><path d="M25885 4825 c-351 -50 -625 -242 -836 -587 -27 -44 -49 -84 -49 -89
+0 -5 -4 -9 -10 -9 -6 0 -10 120 -10 339 0 371 3 354 -61 340 -109 -25 -152
+-31 -269 -37 l-125 -7 -3 -1508 -2 -1507 227 2 228 3 5 1030 5 1030 28 80
+c150 425 431 700 760 745 90 12 94 12 222 -22 94 -25 170 -107 213 -233 30
+-87 32 -158 32 -1385 l0 -1250 225 0 226 0 -4 1268 c-4 1362 -1 1282 -53 1412
+-74 186 -234 319 -444 369 -44 11 -195 32 -208 30 -4 -1 -47 -7 -97 -14z"></path><path d="M32275 4825 c-662 -74 -1038 -675 -764 -1219 103 -202 400 -427 737
+-557 41 -16 67 -27 102 -42 19 -9 60 -25 90 -37 252 -98 446 -242 504 -374 37
+-85 40 -103 40 -231 -1 -143 -12 -187 -76 -292 -51 -83 -204 -213 -252 -213
+-6 0 -16 -4 -21 -8 -6 -5 -28 -13 -50 -19 -412 -113 -834 118 -936 512 -16 60
+-17 266 -2 315 41 132 34 136 -137 92 l-105 -27 -3 -85 c-15 -367 176 -701
+483 -844 251 -116 599 -138 860 -54 127 41 252 105 303 155 8 7 30 25 49 40
+67 52 172 203 213 308 118 301 39 679 -183 881 -81 75 -307 202 -467 264 -30
+12 -71 28 -90 37 -19 8 -44 19 -55 23 -416 161 -681 392 -725 633 -94 510 637
+849 1038 483 143 -131 195 -273 190 -523 -2 -162 -4 -157 48 -144 221 55 197
+34 195 172 -2 126 -16 194 -62 296 -10 24 -19 45 -19 48 0 4 -19 34 -42 68
+-183 270 -475 386 -863 342z"></path><path d="M30745 4818 c-29 -9 -60 -18 -135 -39 -19 -5 -83 -13 -141 -18 -59
+-5 -112 -12 -118 -15 -8 -5 -11 -423 -11 -1497 l0 -1489 228 2 227 3 0 1529
+c0 1011 -3 1530 -10 1532 -5 1 -23 -2 -40 -8z"></path></g></svg></a>
+    <a class="btn btn-ice" href="#offer">Prenota l'audit</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1 · ATTENZIONE · 016 Hero tipografico con parola evidenziata -->
+  <section class="h16 dark grid-bg" aria-labelledby="h-hero">
+    <div class="wrap">
+      <h1 class="h16-title" id="h-hero">
+        <span class="ln">C'è <span class="h16-mark">fatturato</span></span>
+        <span class="ln">fermo dentro</span>
+        <span class="ln">la tua azienda.</span>
+      </h1>
+      <p class="lead h16-sub">Ore spese su lavori che una macchina fa in minuti. Clienti che aspettano una risposta. Dati che nessuno guarda. L'intelligenza artificiale può sbloccarli: il punto è sapere dove.</p>
+      <div class="h16-cta">
+        <a class="btn btn-ice" href="#problema">Scopri dove</a>
+        <a class="btn btn-ghost" href="#come-funziona">Come funziona</a>
+      </div>
+      <p class="h16-note">Consulenza AI per imprese · Milano e Varsavia, dal 2019</p>
+    </div>
+  </section>
+
+  <!-- 2 · PROBLEMA · 026 Lista dei dolori con X e divisori -->
+  <section class="light" id="problema" aria-labelledby="h-problema">
+    <div class="wrap">
+      <div class="col26">
+        <h2 class="t-lg" id="h-problema">L'AI c'è. Il fatturato che dovrebbe portarti, no.</h2>
+        <p class="lead" style="margin-top:18px">Se ti riconosci in almeno due di queste frasi, stai lasciando soldi sul tavolo.</p>
+        <ul class="pains">
+          <li><span class="xr" aria-hidden="true">&#215;</span><span class="say">Uso ChatGPT per scrivere qualche email, ma in azienda nessuno sa cosa ci si può fare davvero.</span></li>
+          <li><span class="xr" aria-hidden="true">&#215;</span><span class="say">Ogni settimana il mio team perde ore su lavori ripetitivi che una macchina farebbe in minuti.</span></li>
+          <li><span class="xr" aria-hidden="true">&#215;</span><span class="say">I concorrenti dicono di usare l'AI e non so se è marketing o se mi stanno passando davanti.</span></li>
+          <li><span class="xr" aria-hidden="true">&#215;</span><span class="say">Abbiamo pagato un tool AI e dopo un mese non lo usava più nessuno.</span></li>
+          <li><span class="xr" aria-hidden="true">&#215;</span><span class="say">Non so se i dati dei miei clienti possono finire dentro un'AI senza problemi di GDPR.</span></li>
+          <li><span class="xr" aria-hidden="true">&#215;</span><span class="say">Ogni settimana mi scrive un fornitore con «la soluzione AI» e non so a chi credere.</span></li>
+        </ul>
+        <p class="chiusura26">Il problema non è l'AI. È che nessuno ti ha ancora detto dove, nella tua azienda, fa soldi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · SOLUZIONE TRANSIZIONE · 033 Rottura "non è X, è Y" -->
+  <section class="hinge" aria-labelledby="h-hinge">
+    <div class="wrap">
+      <p class="riga giu"><span class="att">Non ti serve</span><span class="cat">un altro tool AI.</span></p>
+      <h2 class="riga su" id="h-hinge"><span class="att">Ti serve</span>la tua <em>Mappa AI.</em></h2>
+    </div>
+  </section>
+
+  <!-- 4 · OFFER · 108 Prenotazione call con calendario e slot -->
+  <section class="light" id="offer" aria-labelledby="h-offer">
+    <div class="wrap">
+      <div class="top108">
+        <h2 class="t-lg" id="h-offer">Prenota il tuo audit AI gratuito di 60 minuti</h2>
+        <p class="lead" style="margin-top:18px">Veniamo nella tua azienda (o ci vediamo in videocall), guardiamo come lavorate oggi e ti diciamo, processo per processo, dove usare Claude, ChatGPT o Grok e quanto ti fa guadagnare. Alla fine hai in mano la tua Mappa AI. Gratis e senza impegno.</p>
+      </div>
+
+      <div class="duo">
+        <div class="card pane">
+          <div class="panehd">
+            <h3>Scegli il giorno</h3>
+            <div class="monthnav">
+              <button type="button" class="mnbtn" id="prev" aria-label="Mese precedente">&#8249;</button>
+              <b id="mese" aria-live="polite"></b>
+              <button type="button" class="mnbtn" id="next" aria-label="Mese successivo">&#8250;</button>
+            </div>
+          </div>
+          <p class="tz">Orari in ora italiana.</p>
+          <div class="cal">
+            <div class="dows" aria-hidden="true"><span>LUN</span><span>MAR</span><span>MER</span><span>GIO</span><span>VEN</span><span>SAB</span><span>DOM</span></div>
+            <div class="days" id="giorni"></div>
+          </div>
+          <div class="key">
+            <span><i class="sw"></i>giorni prenotabili</span>
+            <span><i class="sw no"></i>giorni non disponibili</span>
+          </div>
+        </div>
+
+        <div class="card pane" id="pannello-orari">
+          <div class="panehd"><h3>Scegli l'orario</h3></div>
+          <p class="pick">Giorno scelto: <b id="giorno-scelto">nessuno</b></p>
+          <div class="slots" id="orari">
+            <p class="vuoto">Scegli un giorno per vedere gli orari liberi.</p>
+          </div>
+          <div class="panefoot">
+            <a class="btn btn-navy full" href="#" id="conferma" role="button" aria-disabled="true">Conferma il mio audit gratuito</a>
+            <div class="done" role="status"><strong>Audit prenotato.</strong><span id="riepilogo"></span></div>
+            <small>Ricevi subito la conferma via email. Puoi spostare l'appuntamento quando vuoi.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="who">
+        <div class="avatar" role="img" aria-label="Ritratto di Lorenzo Bertani">LB</div>
+        <div class="txt">
+          <strong>Lorenzo Bertani</strong>
+          <p class="role">Founder e CEO di Tremendis</p>
+          <p style="margin:0">Vent'anni tra operations e trasformazione digitale. Ti dice anche dove l'AI non serve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · SOLUZIONE USP · 036 Il vecchio modo / il nuovo modo -->
+  <section class="dark grid-bg" aria-labelledby="h-usp">
+    <div class="wrap">
+      <div class="testa">
+        <h2 class="t-lg" id="h-usp">Perché non siamo l'ennesima consulenza AI</h2>
+        <p class="lead" style="margin-top:16px">Di aziende che «fanno AI» ce ne sono migliaia. Ecco cosa ci rende diversi, punto per punto.</p>
+      </div>
+      <div class="confronto">
+        <div class="col vecchio">
+          <span class="et">Il solito modo</span>
+          <h3>La consulenza AI che conosci già</h3>
+          <div class="voce"><span class="mk" aria-hidden="true">&#215;</span><span>Ti vende un tool prima di sapere come lavori.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#215;</span><span>Slide e webinar uguali per tutti.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#215;</span><span>Parla solo con chi firma il contratto.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#215;</span><span>Promette tutto, subito, ovunque.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#215;</span><span>Finito il progetto sparisce, e tu resti dipendente da lui.</span></div>
+        </div>
+        <div class="col nuovo">
+          <span class="et">Il modo Tremendis</span>
+          <h3>Prima il processo, poi lo strumento</h3>
+          <div class="voce"><span class="mk" aria-hidden="true">&#10003;</span><span>Scegliamo lo strumento dopo aver visto il processo: Claude, ChatGPT, Grok, o nessuno.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#10003;</span><span>Ogni consiglio parte dai tuoi processi e dai tuoi numeri.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#10003;</span><span>Parliamo con chi fa il lavoro, non solo con chi lo compra.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#10003;</span><span>Ti diciamo anche dove l'AI non serve.</span></div>
+          <div class="voce"><span class="mk" aria-hidden="true">&#10003;</span><span>Formiamo il tuo team: la competenza resta in azienda.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · SOLUZIONE · 039 Tre step orizzontali con linea di connessione -->
+  <section class="light" id="come-funziona" aria-labelledby="h-steps">
+    <div class="wrap">
+      <div class="intro39">
+        <h2 class="t-lg" id="h-steps">Come funziona l'audit gratuito</h2>
+        <p class="lead" style="margin-top:18px">60 minuti, tre passaggi. Tu ci mostri come lavorate, noi ti diciamo dove l'AI rende.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3 class="t-md">Prenoti</h3>
+          <p>Scegli giorno e orario dal calendario. Ti mandiamo tre domande sulla tua azienda: bastano 5 minuti per rispondere.</p>
+          <div class="esito">Arriviamo preparati, non si parte da zero.</div>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3 class="t-md">Guardiamo come lavorate</h3>
+          <p>In 60 minuti, in azienda o in videocall, ripercorriamo con te i processi chiave: vendite, clienti, amministrazione, operations.</p>
+          <div class="esito">Vedi dove si perdono ore e soldi.</div>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3 class="t-md">Ricevi la tua Mappa AI</h3>
+          <p>Entro 48 ore ti mandiamo la mappa. Per ogni processo trovi lo strumento giusto, cosa cambia e quanto vale.</p>
+          <div class="esito">Sai esattamente da dove partire, anche senza di noi.</div>
+        </div>
+      </div>
+      <div class="chiusura39">
+        <a class="btn btn-navy" href="#offer">Prenota l'audit gratuito</a>
+        <p>Gratis e senza impegno. La mappa resta tua anche se non lavoriamo insieme.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · OBIEZIONI · 088 Le tre obiezioni pesanti in blocchi larghi (solo il primo blocco) -->
+  <section class="fog" aria-labelledby="h-obiezioni">
+    <div class="wrap">
+      <div class="intro88">
+        <h2 class="t-lg" id="h-obiezioni">Il dubbio che hai adesso</h2>
+        <p class="lead" style="margin-top:16px">È normale averlo. Ti rispondiamo senza giri di parole.</p>
+      </div>
+      <div class="blocks">
+        <div class="card blk">
+          <span class="count">Il dubbio più comune</span>
+          <h3>«Vi ho appena conosciuti. Perché dovrei farvi entrare nella mia azienda, e per giunta gratis?»</h3>
+          <div class="body88">
+            <p>Giusto chiederselo. L'audit gratuito serve anche a noi: è il modo più onesto per farti vedere come lavoriamo, invece di chiederti di crederci sulla parola. Se dopo 60 minuti pensi che non valiamo il tuo tempo, lo hai scoperto senza spendere un euro.</p>
+            <p>Sui dati stai tranquillo: durante l'audit non tocchiamo i tuoi sistemi e non ti chiediamo nessun accesso. Ci basta che tu ci racconti come lavorate. Se vuoi, firmiamo un accordo di riservatezza prima di iniziare. E la Mappa AI che ricevi è tua: puoi usarla da solo, con il tuo team o con un altro fornitore.</p>
+          </div>
+          <p class="punch">Nessun accesso ai tuoi dati, nessun obbligo di continuare. La mappa resta tua.</p>
+          <p class="proof"><span class="yr">2019</span><span>Tremendis lavora dal 2019: ventiquattro persone tra Milano e Varsavia, fra strategia, engineering e governance.</span></p>
+        </div>
+      </div>
+      <div class="close88">
+        <a class="btn btn-navy" href="#offer">Prenota l'audit gratuito</a>
+        <p>60 minuti, zero costi, zero impegno.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · CTA · 099 Banda CTA centrata a tutta larghezza -->
+  <section class="band" aria-labelledby="h-cta">
+    <div class="wrap">
+      <div class="mid">
+        <h2 class="t-xl" id="h-cta">
+          <span class="row2">Tra 60 minuti sai</span>
+          <span class="row2">dove l'AI ti fa guadagnare.</span>
+        </h2>
+        <p class="lead">Audit gratuito e senza impegno. La Mappa AI resta tua.</p>
+        <div class="acts">
+          <a class="btn btn-ice" href="#offer">Prenota l'audit gratuito</a>
+          <a class="btn btn-ghost" href="#come-funziona">Rivedi come funziona</a>
+        </div>
+        <small class="foot99">Ci vogliono 30 secondi per scegliere il giorno.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · FAQ · 084 Domande sempre aperte su due colonne -->
+  <section class="light" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="head84">
+        <h2 class="t-lg" id="h-faq">Domande frequenti</h2>
+        <p class="lead" style="margin-top:16px">Le risposte veloci a quello che ci chiedono tutti prima di prenotare.</p>
+      </div>
+      <div class="qas">
+        <div class="qa84"><h3 class="q">Quanto costa l'audit?</h3><p class="a">Niente. È gratuito e non ti chiediamo la carta di credito.</p></div>
+        <div class="qa84"><h3 class="q">Quanto dura?</h3><p class="a">60 minuti, più 5 minuti prima per rispondere a tre domande sulla tua azienda.</p></div>
+        <div class="qa84"><h3 class="q">Si fa di persona o online?</h3><p class="a">Come preferisci: veniamo in azienda oppure ci vediamo in videocall.</p></div>
+        <div class="qa84"><h3 class="q">Devo preparare qualcosa?</h3><p class="a">No. Ci basta che ci racconti come lavorate: niente documenti, niente accessi.</p></div>
+        <div class="qa84"><h3 class="q">Per che tipo di aziende è?</h3><p class="a">Per le aziende con processi che si ripetono ogni giorno: vendite, assistenza clienti, amministrazione, operations.</p></div>
+        <div class="qa84"><h3 class="q">E se non uso ancora nessuno strumento AI?</h3><p class="a">Meglio: partiamo da zero e ti evitiamo di comprare il tool sbagliato.</p></div>
+        <div class="qa84"><h3 class="q">Cosa ricevo alla fine?</h3><p class="a">La tua Mappa AI entro 48 ore: per ogni processo, lo strumento consigliato, cosa cambia e quanto vale.</p></div>
+        <div class="qa84"><h3 class="q">Dopo mi chiamerete per vendermi qualcosa?</h3><p class="a">Ti chiediamo se vuoi una mano a metterla in pratica. Se dici di no, finisce lì.</p></div>
+      </div>
+      <div class="end84">
+        <p>Hai un'altra domanda?</p>
+        <div class="cta">
+          <a class="btn btn-navy" href="#offer">Prenota l'audit gratuito</a>
+          <a class="btn btn-ghost" href="mailto:info@tremendis.net">Scrivici una email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="in">
+    <svg viewBox="0 0 3345.000000 733.000000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,733.000000) scale(0.100000,-0.100000)" fill="currentColor" stroke="none"><path d="M4341 7224 c-81 -41 -100 -67 -465 -639 -91 -143 -209 -325 -260
+-405 -52 -80 -150 -231 -218 -337 -68 -106 -139 -217 -158 -247 -19 -30 -97
+-153 -174 -273 -152 -240 -308 -483 -447 -698 -50 -77 -124 -194 -166 -260
+-41 -66 -94 -149 -118 -185 -23 -36 -69 -105 -100 -155 -59 -92 -87 -135 -217
+-335 -41 -63 -87 -136 -104 -162 -16 -26 -97 -152 -180 -280 -83 -128 -179
+-276 -213 -328 -33 -52 -122 -189 -197 -305 -75 -115 -182 -282 -237 -370 -55
+-88 -138 -218 -185 -290 -204 -314 -241 -371 -368 -570 -73 -115 -140 -219
+-148 -231 -55 -79 -285 -455 -294 -483 -30 -86 2 -177 77 -219 50 -28 105 -43
+330 -88 288 -57 399 -76 721 -126 116 -18 564 -18 645 0 646 142 841 528 694
+1372 -153 872 -153 1298 -3 1845 60 219 129 391 222 554 20 36 44 79 52 96 8
+16 42 57 75 90 108 109 203 106 470 -16 33 -15 105 -46 160 -69 55 -23 125
+-53 155 -67 30 -14 75 -33 100 -43 25 -10 80 -34 123 -54 43 -20 81 -36 83
+-36 3 0 31 -12 62 -26 31 -14 71 -32 87 -39 17 -7 68 -29 115 -50 47 -20 99
+-43 115 -50 17 -7 80 -34 140 -60 61 -26 124 -53 140 -60 17 -7 59 -27 95 -43
+36 -17 133 -59 215 -95 437 -188 820 -374 876 -424 107 -97 112 -189 22 -428
+-203 -538 -684 -1201 -1477 -2039 -376 -396 -371 -391 -386 -431 -28 -74 30
+-96 145 -56 58 21 638 276 983 432 35 16 65 29 67 29 2 0 32 13 67 29 35 16
+108 48 163 71 55 23 134 58 175 77 41 19 167 75 280 123 203 87 275 119 378
+166 29 13 55 24 58 24 6 0 115 46 191 81 24 10 45 19 48 19 5 0 171 69 232 96
+17 8 34 14 37 14 4 0 44 16 89 36 102 45 97 43 247 103 1005 399 948 375 1029
+430 127 87 191 191 191 311 0 167 -113 290 -419 455 -228 123 -316 168 -1121
+571 -766 385 -893 449 -1125 573 -508 273 -847 570 -964 846 -5 11 -18 41 -29
+65 -11 25 -26 63 -33 85 -6 22 -16 51 -20 65 -78 224 -90 401 -98 1415 -5 571
+-11 880 -18 900 -43 123 -106 152 -212 99z"></path><path d="M29485 5870 c-48 -19 -260 -50 -346 -50 -18 0 -19 -22 -19 -810 0
+-445 -3 -810 -8 -810 -4 0 -13 15 -21 33 -191 454 -434 637 -817 613 -432 -27
+-789 -364 -903 -851 -7 -27 -16 -66 -21 -85 -9 -39 -24 -134 -41 -260 -14
+-109 -14 -642 1 -751 30 -231 30 -234 66 -384 89 -380 322 -666 626 -769 227
+-76 513 -70 705 15 24 11 45 19 48 19 40 0 238 180 310 282 55 79 55 80 55
+-122 l0 -180 220 0 220 0 0 2060 0 2060 -27 -1 c-16 0 -37 -4 -48 -9z m-1026
+-1181 c221 -36 432 -203 527 -419 28 -62 34 -78 48 -123 98 -302 118 -1428 30
+-1762 -41 -159 -90 -246 -206 -371 -216 -230 -580 -243 -794 -27 -133 135
+-208 344 -256 718 -20 158 -17 936 5 1085 57 396 140 621 282 766 80 80 138
+112 245 133 25 5 47 9 49 10 2 1 34 -4 70 -10z"></path><path d="M10382 5713 l3 -108 478 -5 477 -5 3 -1915 2 -1915 278 -3 277 -2 0
+1920 0 1920 478 2 477 3 3 108 3 107 -1241 0 -1241 0 3 -107z"></path><path d="M30500 5753 c-177 -65 -257 -214 -198 -370 111 -298 541 -221 541 97
+1 179 -189 329 -343 273z"></path><path d="M20405 4844 c-140 -18 -251 -58 -399 -143 -146 -84 -363 -323 -403
+-443 -11 -35 -43 14 -43 67 0 77 -107 300 -179 373 -168 173 -521 197 -804 54
+-173 -87 -372 -283 -477 -470 -13 -23 -27 -42 -32 -42 -4 0 -8 135 -8 300 0
+165 -2 300 -5 300 -3 0 -47 -14 -97 -30 -81 -27 -189 -45 -313 -53 l-40 -2 0
+-1495 0 -1495 228 -3 227 -2 0 991 c0 965 2 1032 32 1179 30 152 141 403 198
+450 3 3 23 26 43 52 215 266 614 299 737 60 45 -86 44 -63 50 -1422 l5 -1305
+228 -3 227 -2 0 993 c0 1023 2 1082 41 1222 6 22 13 52 16 68 3 15 9 30 14 33
+5 3 9 12 9 21 0 94 223 394 345 463 80 46 101 56 135 67 253 80 427 12 488
+-192 30 -102 32 -183 32 -1417 l0 -1258 225 2 225 3 0 1236 c0 713 -4 1268
+-10 1311 -45 355 -338 579 -695 532z"></path><path d="M13358 4835 c-29 -29 -247 -75 -355 -75 l-63 0 0 -1500 0 -1500 230
+0 230 0 0 976 c0 631 4 992 10 1022 6 26 15 70 21 97 14 67 70 248 81 259 4 6
+8 16 8 24 0 62 180 358 247 405 133 95 299 72 362 -50 14 -27 15 -202 1 -252
+-5 -20 -23 -94 -40 -166 -17 -71 -35 -146 -40 -166 -20 -73 -31 -69 179 -69
+202 0 198 -1 212 54 4 17 17 67 29 111 103 394 46 698 -147 786 -106 48 -280
+54 -373 12 -19 -8 -51 -22 -70 -31 -102 -46 -219 -152 -298 -270 -61 -91 -162
+-312 -162 -354 0 -10 -4 -18 -10 -18 -6 0 -10 125 -10 355 0 338 -1 355 -18
+355 -10 0 -21 -2 -24 -5z"></path><path d="M15800 4825 c-316 -71 -598 -279 -752 -556 -14 -25 -31 -54 -37 -65
+-201 -351 -264 -1085 -139 -1614 91 -389 386 -719 738 -829 41 -13 86 -27 100
+-31 116 -37 441 -49 565 -21 87 19 184 49 232 72 24 10 45 19 48 19 20 0 148
+91 202 143 168 161 234 325 252 627 9 160 14 152 -99 185 -111 32 -135 33
+-125 3 14 -44 18 -356 5 -406 -128 -497 -682 -707 -1107 -420 -123 82 -248
+264 -288 418 -3 14 -10 41 -15 60 -11 40 -35 188 -45 270 -9 74 -33 553 -28
+563 2 4 380 7 839 7 l834 0 0 133 c0 273 -40 571 -102 762 -103 319 -340 582
+-590 656 -132 39 -369 51 -488 24z m259 -116 c135 -43 240 -137 309 -274 58
+-117 75 -168 119 -365 16 -76 53 -502 53 -628 l0 -42 -612 2 -613 3 3 110 c18
+699 170 1040 532 1193 34 14 165 15 209 1z"></path><path d="M22735 4828 c-334 -79 -606 -272 -757 -537 -122 -213 -176 -375 -227
+-686 -24 -145 -34 -425 -21 -595 12 -172 38 -353 60 -420 4 -14 13 -45 20 -70
+85 -309 309 -572 610 -716 84 -40 91 -43 155 -60 166 -44 190 -47 375 -48 261
+-1 388 30 598 145 134 73 297 282 334 428 30 119 39 181 45 308 l6 142 -24 9
+c-13 6 -44 16 -69 22 -25 7 -63 19 -85 26 -53 16 -58 9 -46 -67 63 -385 -85
+-701 -394 -844 -139 -64 -350 -78 -495 -33 -75 23 -146 52 -172 70 -14 10 -30
+18 -35 18 -62 0 -236 242 -290 405 -19 56 -27 89 -52 220 -21 108 -58 675 -46
+695 4 6 311 10 841 10 l834 0 0 116 c0 162 -27 466 -50 569 -100 443 -275 699
+-575 840 -120 56 -409 85 -540 53z m246 -122 c106 -32 237 -137 284 -227 45
+-86 55 -111 84 -194 52 -155 84 -358 95 -600 4 -71 9 -165 13 -207 l6 -78
+-618 0 -617 0 6 123 c19 368 57 601 122 755 36 83 51 112 95 178 138 206 348
+305 530 250z"></path><path d="M25885 4825 c-351 -50 -625 -242 -836 -587 -27 -44 -49 -84 -49 -89
+0 -5 -4 -9 -10 -9 -6 0 -10 120 -10 339 0 371 3 354 -61 340 -109 -25 -152
+-31 -269 -37 l-125 -7 -3 -1508 -2 -1507 227 2 228 3 5 1030 5 1030 28 80
+c150 425 431 700 760 745 90 12 94 12 222 -22 94 -25 170 -107 213 -233 30
+-87 32 -158 32 -1385 l0 -1250 225 0 226 0 -4 1268 c-4 1362 -1 1282 -53 1412
+-74 186 -234 319 -444 369 -44 11 -195 32 -208 30 -4 -1 -47 -7 -97 -14z"></path><path d="M32275 4825 c-662 -74 -1038 -675 -764 -1219 103 -202 400 -427 737
+-557 41 -16 67 -27 102 -42 19 -9 60 -25 90 -37 252 -98 446 -242 504 -374 37
+-85 40 -103 40 -231 -1 -143 -12 -187 -76 -292 -51 -83 -204 -213 -252 -213
+-6 0 -16 -4 -21 -8 -6 -5 -28 -13 -50 -19 -412 -113 -834 118 -936 512 -16 60
+-17 266 -2 315 41 132 34 136 -137 92 l-105 -27 -3 -85 c-15 -367 176 -701
+483 -844 251 -116 599 -138 860 -54 127 41 252 105 303 155 8 7 30 25 49 40
+67 52 172 203 213 308 118 301 39 679 -183 881 -81 75 -307 202 -467 264 -30
+12 -71 28 -90 37 -19 8 -44 19 -55 23 -416 161 -681 392 -725 633 -94 510 637
+849 1038 483 143 -131 195 -273 190 -523 -2 -162 -4 -157 48 -144 221 55 197
+34 195 172 -2 126 -16 194 -62 296 -10 24 -19 45 -19 48 0 4 -19 34 -42 68
+-183 270 -475 386 -863 342z"></path><path d="M30745 4818 c-29 -9 -60 -18 -135 -39 -19 -5 -83 -13 -141 -18 -59
+-5 -112 -12 -118 -15 -8 -5 -11 -423 -11 -1497 l0 -1489 228 2 227 3 0 1529
+c0 1011 -3 1530 -10 1532 -5 1 -23 -2 -40 -8z"></path></g></svg>
+    <span>Consulenza AI per imprese · Milano e Varsavia, dal 2019</span>
+    <span>© 2026 Tremendis</span>
+  </div>
+</footer>
+
+<script>
+/* Calendario: mese reale, giorni feriali prenotabili da domani per 8 settimane;
+   giorno scelto -> mostra i suoi orari; orario scelto -> sblocca la conferma. */
+(function(){
+  var MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+  var GIORNI=['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'];
+  var FESTIVI=['1-1','6-1','25-4','1-5','2-6','15-8','1-11','8-12','24-12','25-12','26-12','31-12'];
+  var ORARI=[['09:00','1 3'],['10:00','1 2'],['11:00','1 2 3'],['12:00','2'],['14:00','1 3'],['15:00','2 3'],['16:00','1'],['17:00','2 3']];
+
+  var oggi=new Date(); oggi.setHours(0,0,0,0);
+  var primo=new Date(oggi); primo.setDate(primo.getDate()+1);
+  var ultimo=new Date(oggi); ultimo.setDate(ultimo.getDate()+56);
+  var vista=new Date(primo.getFullYear(),primo.getMonth(),1);
+
+  var elGiorni=document.getElementById('giorni'), elMese=document.getElementById('mese');
+  var prev=document.getElementById('prev'), next=document.getElementById('next');
+  var orari=document.getElementById('orari'), etichetta=document.getElementById('giorno-scelto');
+  var conferma=document.getElementById('conferma'), pannello=document.getElementById('pannello-orari');
+  var riepilogo=document.getElementById('riepilogo');
+  var scelta={giorno:null,ora:null};
+
+  function prenotabile(d){
+    if(d<primo||d>ultimo) return false;
+    var w=d.getDay(); if(w===0||w===6) return false;
+    return FESTIVI.indexOf(d.getDate()+'-'+(d.getMonth()+1))===-1;
+  }
+  function gruppo(d){ return String((d.getDate()+d.getMonth())%3+1); }
+  function label(d){ return GIORNI[d.getDay()]+' '+d.getDate()+' '+MESI[d.getMonth()]; }
+
+  function disegnaMese(){
+    elMese.textContent=MESI[vista.getMonth()]+' '+vista.getFullYear();
+    prev.disabled=vista<=new Date(primo.getFullYear(),primo.getMonth(),1);
+    next.disabled=new Date(vista.getFullYear(),vista.getMonth()+1,1)>ultimo;
+    elGiorni.innerHTML='';
+    var offset=(new Date(vista.getFullYear(),vista.getMonth(),1).getDay()+6)%7;
+    var n=new Date(vista.getFullYear(),vista.getMonth()+1,0).getDate();
+    for(var i=0;i<offset;i++){ var b=document.createElement('span'); b.className='day blank'; b.setAttribute('aria-hidden','true'); elGiorni.appendChild(b); }
+    for(var g=1;g<=n;g++){
+      var d=new Date(vista.getFullYear(),vista.getMonth(),g), el;
+      if(prenotabile(d)){
+        el=document.createElement('button'); el.type='button'; el.className='day on';
+        el.setAttribute('aria-pressed','false'); el.setAttribute('aria-label',label(d));
+        if(scelta.giorno&&+scelta.giorno===+d){ el.classList.add('sel'); el.setAttribute('aria-pressed','true'); }
+        el.addEventListener('click',scegliGiorno.bind(null,d,el));
+      } else { el=document.createElement('span'); el.className='day off'; }
+      el.textContent=g; elGiorni.appendChild(el);
+    }
+  }
+
+  function scegliGiorno(d,el){
+    elGiorni.querySelectorAll('.day.on').forEach(function(o){ o.classList.remove('sel'); o.setAttribute('aria-pressed','false'); });
+    el.classList.add('sel'); el.setAttribute('aria-pressed','true');
+    scelta.giorno=d; scelta.ora=null; pannello.classList.remove('booked');
+    etichetta.textContent=label(d);
+    var gr=gruppo(d); orari.innerHTML='';
+    ORARI.filter(function(o){ return o[1].split(' ').indexOf(gr)>-1; }).forEach(function(o){
+      var s=document.createElement('button'); s.type='button'; s.className='slot';
+      s.innerHTML='<span class="ora">'+o[0]+'</span><em>60 min</em>';
+      s.addEventListener('click',function(){
+        orari.querySelectorAll('.slot').forEach(function(x){ x.classList.remove('sel'); });
+        s.classList.add('sel'); scelta.ora=o[0]; conferma.setAttribute('aria-disabled','false');
+      });
+      orari.appendChild(s);
+    });
+    conferma.setAttribute('aria-disabled','true');
+  }
+
+  conferma.addEventListener('click',function(e){
+    e.preventDefault();
+    if(!scelta.giorno||!scelta.ora) return;
+    riepilogo.textContent=label(scelta.giorno).replace(/^./,function(c){return c.toUpperCase();})+' alle '+scelta.ora+' · 60 minuti';
+    pannello.classList.add('booked');
+  });
+  prev.addEventListener('click',function(){ vista.setMonth(vista.getMonth()-1); disegnaMese(); });
+  next.addEventListener('click',function(){ vista.setMonth(vista.getMonth()+1); disegnaMese(); });
+  disegnaMese();
+})();
+</script>
+</body>
+</html>

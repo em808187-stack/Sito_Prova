@@ -1,0 +1,154 @@
+{
+  "$schema_version": "1.0.0",
+  "brand": {
+    "name": "Tremendis",
+    "domain": "tremendis.net",
+    "category": "Consulenza AI per aziende italiane",
+    "tagline": "Soluzioni AI per aziende italiane",
+    "positioning": "I tuoi partner in un mondo fast-paced. Non vendiamo tool: aiutiamo a decidere dove l'AI crea valore, dove è rumore e come farla usare davvero — in modo legale, misurabile e allineato al business.",
+    "mission": "Portare l'AI a livello intrinseco nelle organizzazioni: dai processi alla cultura al P&L, con la competenza che resta dentro l'azienda.",
+    "audience": "Aziende italiane già data-driven che vogliono integrare l'AI nei processi, nella cultura e nel P&L, non aggiungere un tool in più allo stack. Interlocutori: direzione, operations, legale, risorse umane.",
+    "pillars": [
+      { "name": "Strategia, non demo", "description": "Si parte da una mappa di processi, dati e vincoli reali, prima di proporre qualsiasi cosa." },
+      { "name": "Conformità AI Act e GDPR", "description": "Governance e legalità dentro il progetto dal primo giorno, non come allegato finale." },
+      { "name": "Adozione reale, non shadow AI", "description": "Formazione per ruolo, policy e playbook: l'adozione si progetta, non si spera." }
+    ],
+    "method": [
+      { "step": 1, "name": "Ascolto", "description": "Processi, dati, vincoli, obiettivi." },
+      { "step": 2, "name": "Selezione", "description": "Pochi casi d'uso, alto impatto." },
+      { "step": 3, "name": "Prova", "description": "Prototipo in produzione, con dati e utenti veri." },
+      { "step": 4, "name": "Scala", "description": "Policy, formazione, KPI e handover al team." }
+    ]
+  },
+
+  "logo": {
+    "files": {
+      "wordmark": "assets/logo.svg",
+      "app_icon": "assets/icon.svg"
+    },
+    "description": "Simbolo geometrico a vela/freccia seguito dal logotipo 'Tremendis'. Il wordmark usa fill 'currentColor' e prende il colore del testo circostante.",
+    "aspect_ratio": "3345:733 (circa 4.56:1)",
+    "app_icon": { "background": "#101B2B", "symbol": "#DFE9F8", "corner_radius": "112/512 (circa 22%)" },
+    "approved_colorways": [
+      { "name": "Ice su Navy (primaria)", "logo": "#DFE9F8", "background": "#101B2B" },
+      { "name": "Navy su Paper", "logo": "#101B2B", "background": "#F2F5F9" },
+      { "name": "Ice su Ink", "logo": "#DFE9F8", "background": "#010100" }
+    ],
+    "clear_space": "Almeno l'altezza del simbolo su ogni lato.",
+    "min_size": { "digital_px_height": 20, "print_mm_height": 6 },
+    "web_size": { "header_height_mobile_px": 24, "header_height_desktop_px": 28 },
+    "dont": [
+      "Non deformare, ruotare o inclinare il logo.",
+      "Non applicare ombre, contorni, gradienti o effetti.",
+      "Non usare colori fuori palette.",
+      "Non posizionare il logo su fotografie o sfondi a basso contrasto.",
+      "Non separare o riposizionare simbolo e logotipo.",
+      "Non ricomporre il logotipo con un altro font."
+    ]
+  },
+
+  "colors": {
+    "primary": [
+      { "name": "Navy", "token": "navy", "hex": "#101B2B", "rgb": [16, 27, 43], "role": "Colore principale del brand. Sfondo predominante e testo su superfici chiare." },
+      { "name": "Ice", "token": "ice", "hex": "#DFE9F8", "rgb": [223, 233, 248], "role": "Testo principale su sfondi scuri, CTA primarie, logo su Navy." }
+    ],
+    "secondary": [
+      { "name": "Ink", "token": "ink", "hex": "#010100", "rgb": [1, 1, 0], "role": "Il nero più profondo, per hero e gradienti." },
+      { "name": "Deep", "token": "deep", "hex": "#0A121E", "rgb": [10, 18, 30], "role": "Superfici scure di secondo livello (card, footer)." },
+      { "name": "Slate", "token": "slate", "hex": "#3A4D66", "rgb": [58, 77, 102], "role": "Bordi, divisori, glow radiali, testo su chiaro." },
+      { "name": "Steel", "token": "steel", "hex": "#6D84A3", "rgb": [109, 132, 163], "role": "Metadati, etichette, testo terziario su scuro." },
+      { "name": "Mist", "token": "mist", "hex": "#94A9C6", "rgb": [148, 169, 198], "role": "Testo secondario e paragrafi lunghi su Navy." }
+    ],
+    "neutrals_light": [
+      { "name": "Fog", "token": "fog", "hex": "#E5EAF2", "rgb": [229, 234, 242], "role": "Superfici chiare secondarie, card su sezioni chiare." },
+      { "name": "Paper", "token": "paper", "hex": "#F2F5F9", "rgb": [242, 245, 249], "role": "Sfondo delle sezioni chiare." }
+    ],
+    "gradients": [
+      { "name": "Hero overlay", "css": "linear-gradient(105deg, #010100 18%, rgba(1,1,0,0.72) 52%, rgba(16,27,43,0.35) 100%)" },
+      { "name": "Section overlay", "css": "linear-gradient(96deg, #010100 20%, rgba(1,1,0,0.86) 46%, rgba(1,1,0,0.45) 100%)" },
+      { "name": "Slate glow", "css": "radial-gradient(circle, rgba(58,77,102,0.55), transparent 62%)" }
+    ],
+    "patterns": [
+      { "name": "Grid su scuro", "css": "linear-gradient(90deg, rgba(223,233,248,0.043) 1px, transparent 1px), linear-gradient(rgba(223,233,248,0.043) 1px, transparent 1px)" },
+      { "name": "Grid su chiaro", "css": "linear-gradient(90deg, rgba(16,27,43,0.05) 1px, transparent 1px), linear-gradient(rgba(16,27,43,0.05) 1px, transparent 1px)" }
+    ],
+    "usage_ratio": { "navy_and_darks": "70%", "ice_and_light_neutrals": "20%", "slate_steel_mist": "10%" },
+    "accessibility_wcag": [
+      { "foreground": "#DFE9F8", "background": "#101B2B", "ratio": 14.13, "level": "AAA" },
+      { "foreground": "#94A9C6", "background": "#101B2B", "ratio": 7.21, "level": "AAA" },
+      { "foreground": "#6D84A3", "background": "#101B2B", "ratio": 4.51, "level": "AA (testo normale)" },
+      { "foreground": "#3A4D66", "background": "#101B2B", "ratio": 2.0, "level": "Non per testo: solo bordi e decorazioni" },
+      { "foreground": "#101B2B", "background": "#F2F5F9", "ratio": 15.82, "level": "AAA" },
+      { "foreground": "#3A4D66", "background": "#F2F5F9", "ratio": 7.89, "level": "AAA" },
+      { "foreground": "#6D84A3", "background": "#F2F5F9", "ratio": 3.5, "level": "Solo testo grande (AA large)" },
+      { "foreground": "#DFE9F8", "background": "#010100", "ratio": 17.05, "level": "AAA" }
+    ]
+  },
+
+  "typography": {
+    "families": {
+      "display": {
+        "name": "Instrument Serif",
+        "source": "Google Fonts",
+        "weights": [400],
+        "fallback": "\"Times New Roman\", Times, serif",
+        "usage": "Titoli (H1–H3), citazioni e numeri grandi. Sempre peso regular: l'eleganza viene dalla dimensione, non dal grassetto."
+      },
+      "text": {
+        "name": "Inter",
+        "source": "Google Fonts (variable 100–900)",
+        "weights": [400, 500, 700],
+        "fallback": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "usage": "Testo corrente, navigazione, bottoni, etichette, UI."
+      }
+    },
+    "scale": [
+      { "token": "display-xl", "role": "H1 hero", "family": "Instrument Serif", "size_px": 84, "line_height": 0.98, "letter_spacing_em": -0.015, "weight": 400 },
+      { "token": "display-l", "role": "H2 di sezione", "family": "Instrument Serif", "size_px": 76, "line_height": 0.98, "letter_spacing_em": -0.015, "weight": 400 },
+      { "token": "display-m", "role": "H2 secondario", "family": "Instrument Serif", "size_px": 72, "line_height": 0.98, "letter_spacing_em": -0.015, "weight": 400 },
+      { "token": "display-s", "role": "H3 card / servizi", "family": "Instrument Serif", "size_px": 44, "line_height": 0.98, "letter_spacing_em": -0.015, "weight": 400 },
+      { "token": "lead", "role": "Sottotitolo / paragrafo introduttivo", "family": "Inter", "size_px": 21, "line_height": 1.55, "weight": 400 },
+      { "token": "body-l", "role": "Punti chiave", "family": "Inter", "size_px": 22, "line_height": 1.5, "weight": 400 },
+      { "token": "body", "role": "Testo corrente", "family": "Inter", "size_px": 16, "line_height": 1.6, "weight": 400 },
+      { "token": "button", "role": "Bottoni e CTA", "family": "Inter", "size_px": 16, "weight": 500 },
+      { "token": "nav", "role": "Navigazione", "family": "Inter", "size_px": 15, "weight": 400 },
+      { "token": "caption", "role": "Metadati (es. 'Insight · 6 min')", "family": "Inter", "size_px": 13, "weight": 400 }
+    ],
+    "rules": [
+      "Titoli in sentence case, mai tutto maiuscolo.",
+      "Interlinea stretta (~0.98) e tracking leggermente negativo sui titoli serif.",
+      "Paragrafi lunghi in Mist su Navy, non in Ice pieno.",
+      "Usare le virgolette basse « » e l'apostrofo tipografico ’."
+    ]
+  },
+
+  "ui": {
+    "border_radius": { "buttons": "9999px (pill)", "cards": "Angoli netti o minimi" },
+    "buttons": {
+      "primary": { "background": "#DFE9F8", "text": "#101B2B", "radius": "9999px", "padding_x_px": [24, 32], "font": "Inter 500 15–16px", "example": "Prenota una call" },
+      "secondary": { "background": "transparent", "text": "#DFE9F8", "border": "1px solid #3A4D66", "radius": "9999px", "example": "Guarda i servizi" }
+    },
+    "layout": { "max_width_px": 1344, "text_max_width_px": [896, 984] },
+    "header": { "background": "rgba(16,27,43,0.95) con blur", "position": "sticky" },
+    "illustration_style": "Diagrammi lineari a nodi su griglia sottile: linee sottili in Slate, nodi in Ice, etichette in Steel. Niente stock photo, niente robot o cervelli luminosi."
+  },
+
+  "voice_and_tone": {
+    "language": "Italiano, seconda persona singolare (tu).",
+    "personality": ["Diretto", "Concreto", "Competente", "Onesto", "Senza hype"],
+    "principles": [
+      { "name": "Contrapposizioni nette", "description": "Definisci cosa fai dicendo cosa non fai.", "examples": ["Strategia, non demo.", "Prototipo in produzione, non in slide.", "L'adozione si progetta, non si spera."] },
+      { "name": "Frasi brevi", "description": "Ritmo veloce, punto fermo frequente, elenchi a tre.", "examples": ["Trenta minuti, una call, zero slide."] },
+      { "name": "Onestà come differenziatore", "description": "Dire anche quando l'AI non serve.", "examples": ["Ti diciamo dove l'AI crea valore nella tua azienda e dove no — anche quando la risposta è che oggi non ti serve."] },
+      { "name": "Linguaggio di business", "description": "Parlare di P&L, KPI, processi e responsabilità, non di modelli e parametri." }
+    ],
+    "preferred_terms": ["casi d'uso", "in produzione", "dati veri", "P&L", "KPI", "governance", "adozione", "handover", "AI-first", "conforme all'AI Act e al GDPR"],
+    "avoid": ["rivoluzionario", "magia", "game changer", "disruptive", "soluzione chiavi in mano", "punti esclamativi", "emoji nei testi istituzionali", "promesse non misurabili"],
+    "cta_examples": ["Prenota una call", "Guarda i servizi", "Scrivici", "Tutti gli insights"]
+  },
+
+  "meta": {
+    "source": "Derivato dall'analisi di https://www.tremendis.net (dicembre 2026).",
+    "notes": "Colori, font e dimensioni estratti dagli stili calcolati del sito. Spazio di rispetto, dimensioni minime e regole d'uso sono raccomandazioni da validare con il team."
+  }
+}
